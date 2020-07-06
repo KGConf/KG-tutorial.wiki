@@ -1,3 +1,3 @@
 * Applications
   * by domain
-    * [Finance](https://github.com/KGConf/KG-tutorial/wiki/topic/Finance)
+    * [Finance](https://github.com/KGConf/KG-tutorial/wiki/topic_Finance)
